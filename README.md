@@ -1,22 +1,22 @@
-# 🎲 Trivial — Juego de preguntas por consola
+# Trivial — Juego de preguntas por consola
  
 Proyecto final de la asignatura **Algoritmos y Estructuras de Datos** (IMAT 1ºB).  
 Implementación en Python de un juego tipo Trivial para múltiples jugadores, con preguntas de verdadero/falso en cuatro categorías temáticas.
  
 ---
  
-## 📋 Descripción
+## Descripción
  
 El jugador lanza un dado virtual que determina la categoría de la pregunta. Si acierta 3 preguntas de una misma categoría, consigue el quesito de esa categoría. El primer jugador en conseguir los 4 quesitos gana la partida.
  
 **Categorías:**
-- 🌍 Geografía
-- 📜 Historia
-- ⚗️ Ciencias Naturales
-- ⚽ Deportes
+- Geografía
+- Historia
+- Ciencias Naturales
+- Deportes
 ---
  
-## 🗂️ Estructura del proyecto
+## Estructura del proyecto
  
 ```
 trivial/
@@ -34,7 +34,7 @@ trivial/
  
 ---
  
-## ▶️ Cómo ejecutar
+## Cómo ejecutar
  
 **Requisitos:** Python 3.x
  
@@ -51,7 +51,7 @@ El programa pedirá el número de jugadores y sus nombres. A partir de ahí, el 
  
 ---
  
-## 🎮 Cómo se juega
+## Cómo se juega
  
 1. Se indica el número de jugadores (1–4) y sus nombres.
 2. En cada turno, se lanza un dado virtual (1–4) que asigna una categoría.
@@ -61,7 +61,7 @@ El programa pedirá el número de jugadores y sus nombres. A partir de ahí, el 
 6. El jugador que complete los **4 quesitos** gana la partida.
 ---
  
-## 🧱 Diseño orientado a objetos
+## Diseño orientado a objetos
  
 La clase `Jugador` encapsula el estado completo de cada participante:
  
@@ -83,7 +83,7 @@ El método `sumarpreg(tematica)` actualiza el contador de la categoría y activa
  
 ---
  
-## 🛠️ Tecnologías
+## Tecnologías
  
 - Python 3
 - Módulo `random` — tirada de dado y selección aleatoria de preguntas
@@ -91,7 +91,7 @@ El método `sumarpreg(tematica)` actualiza el contador de la categoría y activa
 - Programación orientada a objetos
 ---
  
-## 👥 Autores
+## Autores
  
 - **Pablo Güell**
 - **Guzman Pérez**
